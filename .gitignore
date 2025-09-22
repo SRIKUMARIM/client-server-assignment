@@ -1,0 +1,24 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore environment variables
+.env
+
+# Ignore Replit and local configs
+.replit
+.local/
+.config/
+
+# Ignore logs
+logs/
+
+# Ignore system files
+.DS_Store
+
+# Ignore build outputs
+dist/
+*.tar.gz
+
+# Ignore temporary files
+server/public/
+vite.config.ts.*
